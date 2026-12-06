@@ -1,25 +1,39 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="fr">
-  <link rel="stylesheet" href="./style.css">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio cyberpunk — sécurité, code et créativité.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#090711">
+  <meta name="description" content="NEON//BYTE — Portfolio cyberpunk, code et créativité.">
   <title>NEON//BYTE — Cyber Portfolio</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="stylesheet" href="./style.css">
+  <script src="./main.js" defer></script>
 </head>
-  <script src="./main.js"></script>
+
 <body>
   <div class="scanlines" aria-hidden="true"></div>
+
   <header class="topbar">
-    <a class="brand" href="#home" aria-label="NEON BYTE accueil"><span class="brand-mark">N<span>_</span></span> NEON//BYTE</a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <a class="brand" href="#home">
+      <span class="brand-mark">N<span>_</span></span>
+      NEON//BYTE
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      ☰
+    </button>
+
     <nav id="mainNav">
-      <a href="#about">À PROPOS</a><a href="#skills">SKILLS</a><a href="#projects">PROJETS</a><a href="#contact" class="nav-cta">CONTACT ↗</a>
+      <a href="#about">À PROPOS</a>
+      <a href="#skills">SKILLS</a>
+      <a href="#projects">PROJETS</a>
+      <a href="#contact" class="nav-cta">CONTACT ↗</a>
     </nav>
   </header>
 
@@ -27,47 +41,194 @@
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
         <p class="eyebrow"><span class="pulse"></span> SYSTEM ONLINE <span class="muted">// 2026</span></p>
+
         <h1>HELLO,<br>WORLD<span class="pink">_</span></h1>
-        <p class="hero-sub">Je transforme la curiosité en <span class="cyan">code</span>,<br>et les idées en expériences numériques.</p>
-        <div class="hero-actions"><a class="button primary" href="#projects">Explorer mes projets <span>↘</span></a><a class="text-link" href="#about">Qui suis-je ?</a></div>
-        <div class="terminal-mini"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><p><span class="pink">visitor@neonbyte</span>:~$ <span id="typedText">whoami</span><span class="cursor">▋</span></p></div>
+
+        <p class="hero-sub">
+          Je transforme la curiosité en <span class="cyan">code</span>,<br>
+          et les idées en expériences numériques.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explorer mes projets <span>↘</span></a>
+          <a class="text-link" href="#about">Qui suis-je ?</a>
+        </div>
+
+        <div class="terminal-mini">
+          <span class="terminal-dot"></span>
+          <span class="terminal-dot"></span>
+          <span class="terminal-dot"></span>
+          <p><span class="pink">visitor@neonbyte</span>:~$ <span id="typedText">whoami</span><span class="cursor">▋</span></p>
+        </div>
       </div>
-      <div class="hero-art" aria-label="Illustration abstraite cyberpunk">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="avatar-card"><div class="avatar-glow"></div><div class="avatar-face"><span class="hair"></span><span class="eye eye-left"></span><span class="eye eye-right"></span><span class="blush blush-left"></span><span class="blush blush-right"></span><span class="mouth"></span><span class="collar"></span></div><div class="avatar-caption"><span>USER_PROFILE</span><b>♡ soft.exe</b></div></div>
-        <div class="float-tag tag-top">[ ACCESS GRANTED ]</div><div class="float-tag tag-bottom">♥ 100% CHAOS</div>
-        <div class="crosshair cross-one">+</div><div class="crosshair cross-two">+</div>
+
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="avatar-card">
+          <div class="avatar-glow"></div>
+          <img class="avatar-image" src="./avatar.png" alt="Mon avatar cyberpunk">
+          <div class="avatar-caption">
+            <span>USER_PROFILE</span>
+            <b>♡ soft.exe</b>
+          </div>
+        </div>
+
+        <div class="float-tag tag-top">[ ACCESS GRANTED ]</div>
+        <div class="float-tag tag-bottom">♥ 100% CHAOS</div>
+        <div class="crosshair cross-one">+</div>
+        <div class="crosshair cross-two">+</div>
       </div>
-      <div class="hero-footer"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>48°53' N — 2°06' E</span></div>
+
+      <div class="hero-footer">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="scroll-line"></span>
+        <span>WELCOME TO MY WORLD</span>
+      </div>
     </section>
 
     <section class="about section-wrap" id="about">
       <div class="section-label">01 / THE HUMAN.exe</div>
-      <div class="about-grid"><div><h2>Un peu de <span class="pink">code.</span><br>Beaucoup de <span class="cyan">personnalité.</span></h2></div><div class="about-copy"><p>Curieux·se du web, du design et de la cybersécurité, j'aime comprendre comment les choses fonctionnent — puis créer quelque chose de cool avec.</p><p>Mon univers mélange esthétique néon, culture internet et douceur assumée. La tech n'a pas besoin d'être froide. ✦</p><div class="status-line"><span class="pulse"></span> OPEN TO COLLABORATIONS</div></div></div>
+
+      <div class="about-grid">
+        <div>
+          <h2>Un peu de <span class="pink">code.</span><br>Beaucoup de <span class="cyan">personnalité.</span></h2>
+        </div>
+
+        <div class="about-copy">
+          <p>
+            Curieux·se du web, du design et de la cybersécurité,
+            j'aime comprendre comment les choses fonctionnent —
+            puis créer quelque chose de cool avec.
+          </p>
+          <p>
+            Mon univers mélange esthétique néon, culture internet
+            et douceur assumée. La tech n'a pas besoin d'être froide. ✦
+          </p>
+          <div class="status-line"><span class="pulse"></span> OPEN TO COLLABORATIONS</div>
+        </div>
+      </div>
     </section>
 
     <section class="skills section-wrap" id="skills">
-      <div class="section-label">02 / TOOLKIT</div><h2>Mes <span class="pink">capacités</span></h2>
+      <div class="section-label">02 / TOOLKIT</div>
+      <h2>Mes <span class="pink">capacités</span></h2>
+
       <div class="skill-grid">
-        <article class="skill-card"><span class="skill-icon">⌘</span><h3>FRONT-END</h3><p>HTML · CSS · JavaScript</p><div class="meter"><i style="width:86%"></i></div></article>
-        <article class="skill-card"><span class="skill-icon">⌁</span><h3>CYBERSECURITY</h3><p>Linux · réseau · bases web</p><div class="meter"><i style="width:68%"></i></div></article>
-        <article class="skill-card"><span class="skill-icon">✳</span><h3>DESIGN</h3><p>UI · identité · créativité</p><div class="meter"><i style="width:78%"></i></div></article>
+        <article class="skill-card">
+          <span class="skill-icon">⌘</span>
+          <h3>FRONT-END</h3>
+          <p>HTML · CSS · JavaScript</p>
+          <div class="meter"><i style="width: 86%"></i></div>
+        </article>
+
+        <article class="skill-card">
+          <span class="skill-icon">⌁</span>
+          <h3>CYBERSECURITY</h3>
+          <p>Linux · réseau · bases web</p>
+          <div class="meter"><i style="width: 68%"></i></div>
+        </article>
+
+        <article class="skill-card">
+          <span class="skill-icon">✳</span>
+          <h3>DESIGN</h3>
+          <p>UI · identité · créativité</p>
+          <div class="meter"><i style="width: 78%"></i></div>
+        </article>
       </div>
-      <p class="fine-print">* Barres décoratives : remplace les niveaux par tes compétences réelles.</p>
+
+      <p class="fine-print">* Barres décoratives : adapte-les à tes compétences réelles.</p>
     </section>
 
     <section class="projects section-wrap" id="projects">
-      <div class="section-label">03 / SELECTED WORK</div><div class="section-heading"><h2>Projets<span class="pink">_</span></h2><span class="muted">A SMALL COLLECTION</span></div>
+      <div class="section-label">03 / SELECTED WORK</div>
+
+      <div class="section-heading">
+        <h2>Projets<span class="pink">_</span></h2>
+        <span class="muted">A SMALL COLLECTION</span>
+      </div>
+
       <div class="project-grid">
-        <article class="project-card project-large"><div class="project-visual visual-terminal"><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i><span>terminal.sh</span></div><div class="mock-code"><p><b>root@lab</b>:~# scan --safe</p><p class="cyan">[*] Initializing environment...</p><p>[+] Host status: <span class="green">online</span></p><p>[+] Learning mode: <span class="pink">enabled</span></p><p class="dim">_</p></div></div></div><div class="project-info"><div><h3>CYBER LAB</h3><p>Un mini-lab pour documenter mes apprentissages en sécurité.</p></div><span class="project-number">01</span></div><div class="tags"><span>LEARNING</span><span>LINUX</span><span>NOTES</span></div></article>
-        <article class="project-card"><div class="project-visual visual-pink"><div class="pixel-heart">♡</div><span class="visual-label">DESIGN / 001</span></div><div class="project-info"><div><h3>SOFT INTERFACE</h3><p>Une interface web pastel et néon.</p></div><span class="project-number">02</span></div><div class="tags"><span>HTML</span><span>CSS</span><span>UI</span></div></article>
-        <article class="project-card"><div class="project-visual visual-grid"><div class="grid-orb"></div><span class="visual-label">EXPERIMENT / 002</span></div><div class="project-info"><div><h3>PIXEL PLAYGROUND</h3><p>Terrain d'expérimentation visuelle.</p></div><span class="project-number">03</span></div><div class="tags"><span>CREATIVE</span><span>WEB</span></div></article>
+        <article class="project-card project-large">
+          <div class="project-visual visual-terminal">
+            <div class="mock-window">
+              <div class="mock-bar"><i></i><i></i><i></i><span>terminal.sh</span></div>
+              <div class="mock-code">
+                <p><b>root@lab</b>:~# scan --safe</p>
+                <p class="cyan">[*] Initializing environment...</p>
+                <p>[+] Host status: <span class="green">online</span></p>
+                <p>[+] Learning mode: <span class="pink">enabled</span></p>
+                <p class="dim">_</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-info">
+            <div>
+              <h3>CYBER LAB</h3>
+              <p>Un mini-lab pour documenter mes apprentissages en sécurité.</p>
+            </div>
+            <span class="project-number">01</span>
+          </div>
+          <div class="tags"><span>LEARNING</span><span>LINUX</span><span>NOTES</span></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual visual-pink">
+            <div class="pixel-heart">♡</div>
+            <span class="visual-label">DESIGN / 001</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>SOFT INTERFACE</h3>
+              <p>Une interface web pastel et néon.</p>
+            </div>
+            <span class="project-number">02</span>
+          </div>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>UI</span></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual visual-grid">
+            <div class="grid-orb"></div>
+            <span class="visual-label">EXPERIMENT / 002</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>PIXEL PLAYGROUND</h3>
+              <p>Terrain d'expérimentation visuelle.</p>
+            </div>
+            <span class="project-number">03</span>
+          </div>
+          <div class="tags"><span>CREATIVE</span><span>WEB</span></div>
+        </article>
       </div>
     </section>
 
-    <section class="contact section-wrap" id="contact"><div class="section-label">04 / ESTABLISH CONNECTION</div><div class="contact-panel"><div><p class="eyebrow">HAVE A NICE IDEA?</p><h2>Let's make<br>something <span class="pink">neon.</span></h2><p class="contact-desc">Un projet, une question ou juste envie de discuter tech ? Ma boîte de réception est ouverte.</p></div><a class="button primary" href="mailto:hello@example.com">M'écrire un message ↗</a><span class="contact-decoration">✳</span></div></section>
+    <section class="contact section-wrap" id="contact">
+      <div class="section-label">04 / ESTABLISH CONNECTION</div>
+
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow">HAVE A NICE IDEA?</p>
+          <h2>Let's make<br>something <span class="pink">neon.</span></h2>
+          <p class="contact-desc">
+            Un projet, une question ou juste envie de discuter tech ?
+            Ma boîte de réception est ouverte.
+          </p>
+        </div>
+
+        <a class="button primary" href="mailto:hello@example.com">M'écrire un message ↗</a>
+        <span class="contact-decoration">✳</span>
+      </div>
+    </section>
   </main>
-  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">N<span>_</span></span> NEON//BYTE</a><span>BUILT WITH <b>♥</b> & TOO MUCH COFFEE</span><span>© <span id="year"></span> — ALL SYSTEMS NOMINAL</span></footer>
-  <script src="js/main.js"></script>
+
+  <footer class="footer section-wrap">
+    <a class="brand" href="#home"><span class="brand-mark">N<span>_</span></span> NEON//BYTE</a>
+    <span>BUILT WITH <b>♥</b> & TOO MUCH COFFEE</span>
+    <span>© <span id="year"></span> — ALL SYSTEMS NOMINAL</span>
+  </footer>
 </body>
 </html>
